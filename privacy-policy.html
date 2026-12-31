@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PoseCoach</title>
+  <style>
+    :root {
+      --bg: #0d0e12;
+      --card: #161820;
+      --text: #f5f6fa;
+      --muted: #b3b8c8;
+      --accent: #f4b860;
+      --border: #2a2e3b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      color: var(--accent);
+    }
+    .meta {
+      margin: 0 0 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      color: #e4e7f0;
+      font-size: 15px;
+    }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    .highlight {
+      background: #1f222e;
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — PoseCoach</h1>
+    <p class="meta">Package: <strong>com.posecoach.app</strong> &middot; Effective Date: December 31, 2026</p>
+
+    <p>
+      This Privacy Policy explains how <strong>PoseCoach</strong> ("the App") handles your
+      information when you use our Android camera and pose-coaching application.
+    </p>
+
+    <div class="highlight">
+      <strong>Short summary:</strong> Real-time body pose tracking runs 100% on your device.
+      Camera frames only leave your device if you explicitly tap the <strong>AI</strong> button
+      for scene-aware pose advice. We do not sell your photos or maintain user accounts.
+    </div>
+
+    <h2>1. Camera &amp; On-Device Pose Detection</h2>
+    <p>
+      PoseCoach requests the <code>CAMERA</code> permission solely to show the live viewfinder,
+      track body landmarks on your device using Google MediaPipe PoseLandmarker, and capture photos
+      when you tap the shutter or enable Auto-Capture. Captured photos are saved directly to your
+      device's gallery (<code>Pictures/PoseCoach</code>). PoseCoach does not continuously upload
+      camera video or images.
+    </p>
+
+    <h2>2. Optional AI Scene Coach</h2>
+    <p>
+      When you tap the <strong>AI</strong> button, PoseCoach sends a single downscaled JPEG image
+      (maximum 768px on the longest edge) along with the list of pose template descriptions over
+      encrypted HTTPS to our proxy service (hosted on Cloudflare Workers), which forwards the
+      request to Google's Gemini API (<code>gemini-3.5-flash-lite</code>) solely to return pose
+      and lighting recommendations. We do not store these images on our servers or associate them
+      with any personal profile.
+    </p>
+
+    <h2>3. Gallery Reference Photo Import</h2>
+    <p>
+      If you choose to tap <strong>Import Pose</strong>, Android's system Photo Picker grants
+      one-time access to the single photo you select. That photo is analyzed locally on your device
+      to extract a pose skeleton overlay; the original photo is never uploaded. Only the derived
+      landmark coordinates are stored in app-private storage on your phone, and you can delete any
+      imported pose at any time inside the app.
+    </p>
+
+    <h2>4. Motion Sensors</h2>
+    <p>
+      PoseCoach reads device accelerometer data strictly on-device to display the live horizon
+      level indicator. Sensor readings are never stored or transmitted.
+    </p>
+
+    <h2>5. Advertising (Google AdMob)</h2>
+    <p>
+      The free version of PoseCoach uses <strong>Google AdMob</strong> to show optional rewarded
+      video ads (for example, to unlock premium pose categories for 24 hours or receive extra AI
+      Scene Coach scans). Google AdMob may collect and process:
+    </p>
+    <ul>
+      <li>Advertising ID (<code>AD_ID</code>) and device identifiers</li>
+      <li>IP address (to estimate general location for ad delivery)</li>
+      <li>Ad interaction events and diagnostic/performance data</li>
+    </ul>
+    <p>
+      Learn more about how Google handles data in ads:
+      <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Privacy Policy</a>.
+      You can reset or delete your Advertising ID anytime in Android Settings under
+      <em>Google &rarr; Ads</em>.
+    </p>
+
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>
+      PoseCoach does not create user accounts or store personal data on its own servers. You can
+      remove all locally stored app data (imported poses, daily scan counters, and unlock timers)
+      at any time by deleting imported poses inside the app, clearing app storage in Android
+      Settings, or uninstalling PoseCoach.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      PoseCoach is intended for users aged 13 and older. We do not knowingly collect personal
+      information from children under 13.
+    </p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy as new features are added. Any changes will be posted on
+      this page with an updated effective date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy, please contact:<br />
+      <strong>Developer:</strong> PoseCoach<br />
+      <strong>Email:</strong> <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">YOUR_SUPPORT_EMAIL@example.com</a>
+      <em>(replace with your real support email before publishing)</em>
+    </p>
+
+    <footer>
+      &copy; 2026 PoseCoach &middot; All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
